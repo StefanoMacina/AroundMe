@@ -1,0 +1,7 @@
+{
+  "name": "AroundMe",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
